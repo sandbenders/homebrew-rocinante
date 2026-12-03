@@ -7,6 +7,8 @@ brew tap sandbenders/rocinante
 brew install roci
 ```
 
+If Homebrew refuses to load the formula because the tap is not trusted, run `brew trust sandbenders/rocinante` and install again.
+
 Then `roci examples` copies the examples to `~/rocinante/examples`, and `roci run` runs a sketch.
 
 This works on Apple silicon Macs only. Other systems have their own downloads: see the
