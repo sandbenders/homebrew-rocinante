@@ -4,7 +4,7 @@ The [Homebrew](https://brew.sh) tap for [rocinante](https://github.com/sandbende
 
 ```
 brew tap sandbenders/rocinante
-brew install roci
+brew install rocinante
 ```
 
 If Homebrew refuses to load the formula because the tap is not trusted, run `brew trust sandbenders/rocinante` and install again.
