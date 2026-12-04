@@ -3,7 +3,6 @@ class Rocinante < Formula
   desc "Small language and framework for creative coding sketches"
   homepage "https://rocinante-lang.org"
   url "https://github.com/sandbenders/rocinante/releases/download/v2026.1.0-alpha/rocinante-2026.1.0-alpha-macos-arm64.tar.gz"
-  version "2026.1.0-alpha"
   sha256 "24f58f9136b69b7645a30a507de3a07b9d3e9aac3f6d4b11cdf34297dffeaaf9"
   license "0BSD"
 
